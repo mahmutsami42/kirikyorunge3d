@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import "@fontsource/rajdhani/latin-500.css";
+@import "@fontsource/rajdhani/latin-ext-500.css";
+@import "@fontsource/rajdhani/latin-600.css";
+@import "@fontsource/rajdhani/latin-ext-600.css";
+@import "@fontsource/rajdhani/latin-700.css";
+@import "@fontsource/rajdhani/latin-ext-700.css";
+@import "@fontsource/exo-2/latin-600.css";
+@import "@fontsource/exo-2/latin-ext-600.css";
+@import "@fontsource/exo-2/latin-800.css";
+@import "@fontsource/exo-2/latin-ext-800.css";
+
+@theme {
+  --font-display: "Exo 2", "Rajdhani", system-ui, sans-serif;
+  --font-body: "Rajdhani", system-ui, sans-serif;
+}
+
+html, body, #root { height: 100%; margin: 0; background: #000; overflow: hidden; }
+body { font-family: "Rajdhani", system-ui, sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased; }
+canvas { display: block; }
+button { cursor: pointer; font-family: inherit; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(120, 210, 255, 0.35); }
+::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); }
+input[type="range"] { height: 4px; }
+@keyframes toastIn { from { transform: translateX(30px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes subIn { from { transform: translateY(10px); opacity: 0; } to { transform: none; opacity: 1; } }
